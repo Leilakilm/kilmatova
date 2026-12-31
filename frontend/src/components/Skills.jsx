@@ -1,4 +1,5 @@
 import Separator from "./cooperation/ui/Separator.jsx";
+import ProgressBar from "./cooperation/ui/ProgressBar.jsx";
 
 const Skills = () => {
     return (
@@ -23,29 +24,17 @@ const Skills = () => {
                         <div className="standard__block">
                             <div className="flex flex-col justify-between gap-32 h-full">
                                 <div>
-                                    <div className={'mb-5'}>
-                                        <h5 className={'mb-2'}>PHP / Laravel</h5>
-                                        <div
-                                            className={'progress-bar flex flex-wrap gap-2 justify-between items-center w-full'}>
-                                            <div className={'scale'} style={{'--percent': '70%'}}></div>
-                                            <h5 className={'percentages whitespace-nowrap shrink-0'}>[ 70% ]</h5>
-                                        </div>
+                                    <div className="mb-5">
+                                        <h5 className="mb-2">PHP / Laravel</h5>
+                                        <ProgressBar percent={80}/>
                                     </div>
-                                    <div className={'mb-5'}>
-                                        <h5 className={'mb-2'}>JavaScript / React</h5>
-                                        <div
-                                            className={'progress-bar flex-wrap gap-2 flex justify-between items-center w-full'}>
-                                            <div className={'scale'} style={{'--percent': '50%'}}></div>
-                                            <h5 className={'percentages whitespace-nowrap shrink-0'}>[ 100% ]</h5>
-                                        </div>
+                                    <div className="mb-5">
+                                        <h5 className="mb-2">JavaScript / React</h5>
+                                        <ProgressBar percent={50}/>
                                     </div>
-                                    <div>
-                                        <h5 className={'mb-2'}>MySQL</h5>
-                                        <div
-                                            className={'progress-bar flex flex-wrap gap-2 justify-between items-center w-full'}>
-                                            <div className={'scale'} style={{'--percent': '80%'}}></div>
-                                            <h5 className={'percentages whitespace-nowrap shrink-0'}>[ 50% ]</h5>
-                                        </div>
+                                    <div className="mb-5">
+                                        <h5 className="mb-2">MySQL</h5>
+                                        <ProgressBar percent={70}/>
                                     </div>
                                 </div>
                             <div className={'skills flex flex-wrap-reverse flex-row-reverse justify-start'}>
