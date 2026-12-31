@@ -1,6 +1,6 @@
 import Arrow from "../components/ui/Arrow.jsx";
 import leila from "../assets/images/LeilaKilm.avif";
-import Separator from "../components/cooperation/ui/Separator.jsx";
+import Separator from "../components/ui/Separator.jsx";
 
 const Privacy = () => {
     return (

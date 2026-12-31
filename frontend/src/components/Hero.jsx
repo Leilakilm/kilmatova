@@ -1,6 +1,7 @@
 import leila from "../assets/images/LeilaKilm.avif"
+import Separator from "./ui/Separator.jsx";
+import {Link} from "react-router-dom";
 import Arrow from "./ui/Arrow.jsx";
-import Separator from "./cooperation/ui/Separator.jsx";
 
 const Hero = () => {
     return (
@@ -10,7 +11,7 @@ const Hero = () => {
                     <div className="grid standard">
                         <div className="standard__block d-flex">
                             <p className={'mb-3'}>Full-Stack разработчик Laravel · React</p>
-                            <Arrow/>
+                            <Arrow to={'/#cooperation'}/>
                         </div>
                         <div className="standard__block display">
                             <img src={leila} className="display__img transition" alt="leila"/>
@@ -26,7 +27,7 @@ const Hero = () => {
                                 разработка в крупной компании, и училась взаимодействовать с другими специалистами.</p>
                             <p>Сейчас продолжаю углубляться в Laravel, осваиваю новые подходы и работаю над
                                 собственными проектами, чтобы делать сайты ещё надёжнее и удобнее.</p>
-                                <a href="#cooperation" className="btn transition">Обсудить проект</a>
+                                <Link to={"/#cooperation"} className="btn transition">Обсудить проект</Link>
                         </div>
                         <div className="standard__block flex flex--description">
                             <div className="mb-1">
@@ -35,7 +36,7 @@ const Hero = () => {
                                 <h3 className="text--primary-blue"> от дизайна до бэкенда</h3>
                             </div>
                             <div className="description">
-                                <span>Мой подход: работаю прозрачно и поэтапно, всегда на связи с клиентом и довожу
+                                <span>Мой подход: работаю прозрачно и поэтапно, всегда на связи с клиентом и довожу
                                     проекты до запуска. После сдачи сайта поддержка 14 дней бесплатно</span>
                             </div>
                         </div>

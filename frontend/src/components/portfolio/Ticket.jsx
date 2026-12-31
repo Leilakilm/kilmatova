@@ -1,4 +1,5 @@
 import Arrow from "../ui/Arrow.jsx";
+import {Link} from "react-router-dom";
 
 const Ticket = ({id, url, title, description, tools}) => {
 
@@ -17,12 +18,12 @@ const Ticket = ({id, url, title, description, tools}) => {
                 <div className="flex flex-col gap-7 justify-between mt-auto">
                     <div className="tools flex flex-wrap gap-3">
                         {tools.map((t, index) => (
-                            <div className="tool" key={index}>{t}</div>
+                            <div className="tool" key={index}>{t.name}</div>
                         ))}
                     </div>
                     <div className="flex justify-between gap-2">
-                        <a href="" className={'text--lavender'}>Смотреть проект</a>
-                        <Arrow color={'text--lavender'}/>
+                        <Link to={`/case/${id}`} className={'text--lavender'}>Смотреть проект</Link>
+                        <Arrow color={'text--lavender'} to={`/case/${id}`}/>
                     </div>
                 </div>
             </div>

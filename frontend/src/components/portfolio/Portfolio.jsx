@@ -1,5 +1,5 @@
 import Tickets from "./tickets/ui/Tickets.jsx";
-import Separator from "../cooperation/ui/Separator.jsx";
+import Separator from "../ui/Separator.jsx";
 
 const Portfolio = () => {
     return (
@@ -30,7 +30,7 @@ const Portfolio = () => {
                                         <span className={'text--uppercase fs-1'}>delivery</span>
                                     </div>
                                 </div>
-                                <p className={'text--uppercase fs-1'}>brief to launch....... 100% - 4.0</p>
+                                <p className={'text--uppercase fs-1 mb-3'}>brief to launch....... 100% - 4.0</p>
                                 <p className={'text--uppercase fs-1'}>revision.............. fixed ///</p>
                             </div>
                         </div>

@@ -1,6 +1,6 @@
 import {useCooperation} from "../model/useCooperation.jsx";
 import Toast from "./Toast.jsx";
-import Separator from "./Separator.jsx";
+import Separator from "../../ui/Separator.jsx";
 
 const Cooperation = () => {
     const {formData, errors, isLoading, generalError, toast, setToast, handleSubmit, handleChange} = useCooperation()

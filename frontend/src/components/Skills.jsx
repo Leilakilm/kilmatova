@@ -1,5 +1,5 @@
-import Separator from "./cooperation/ui/Separator.jsx";
-import ProgressBar from "./cooperation/ui/ProgressBar.jsx";
+import Separator from "./ui/Separator.jsx";
+import ProgressBar from "./ui/ProgressBar.jsx";
 
 const Skills = () => {
     return (

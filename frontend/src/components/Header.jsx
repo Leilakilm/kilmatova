@@ -33,7 +33,7 @@ const Header = () => {
                     </nav>
                     <nav className="grid header__block">
                         <div className="nav__links flex gap-3!">
-                            <Link to={'#technologies'} className="transition whitespace-nowrap">[ Навыки ]</Link>
+                            <Link to={'/#technologies'} className="transition whitespace-nowrap">[ Навыки ]</Link>
                             <Link to={'/#process'} className="transition whitespace-nowrap">[ Процесс ]</Link>
                             <Link to={'/#portfolio'} className="transition whitespace-nowrap">[ Партфолио ]</Link>
                             <Link to={'/#cooperation'} className="transition whitespace-nowrap">[ Сотрудничество
